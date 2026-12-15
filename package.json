@@ -1,0 +1,2 @@
+{ "name": "banco-digital-simulator", "private": true,
+  "scripts": { "build": "node build.js", "dev": "node --env-file=.env build.js && npx serve@14.2.3 public --no-clipboard -c ../serve.json" } }
